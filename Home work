@@ -1,0 +1,10 @@
+# Program to convert a message to uppercase
+
+# 1. Get input from the user
+message = input("Enter the message (e.g., congratulations): ")
+
+# 2. Convert the string to upper case
+upper_message = message.upper()
+
+# 3. Print the result
+print("Uppercase version:", upper_message)
